@@ -1,0 +1,11 @@
+displayName: QOL Java
+subtitle: Extend your ui!
+
+name: qol
+main: qol.Main
+
+java: true
+hidden: true
+
+version: 1
+minGameVersion: 146
